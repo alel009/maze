@@ -1,0 +1,2 @@
+# maze
+made with Python
